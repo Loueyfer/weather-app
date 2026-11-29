@@ -78,3 +78,37 @@
   opacity: 0.5;
   cursor: not-allowed;
 }
+.recent-searches {
+  margin-bottom: 20px;
+  text-align: left;
+}
+
+.recent-searches p {
+  font-size: 13px;
+  color: #cbd5e1;
+  margin-bottom: 10px;
+}
+
+.recent-searches-list {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 8px;
+}
+
+.recent-searches-list button {
+  background-color: #29455e;
+  color: white;
+  border: none;
+  border-radius: 20px;
+  padding: 8px 14px;
+  cursor: pointer;
+}
+
+.recent-searches-list button:hover {
+  background-color: #3979c5;
+}
+
+.recent-searches-list button:disabled {
+  opacity: 0.5;
+  cursor: not-allowed;
+}

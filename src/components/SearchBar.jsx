@@ -1,12 +1,12 @@
-import { useState } from 'react'
+import { useState } from "react";
 
 function SearchBar({ onSearch, loading }) {
-  const [city, setCity] = useState("")
+  const [city, setCity] = useState("");
 
   function handleSearch() {
-    if (!city.trim()) return
+    if (!city.trim()) return;
 
-    onSearch(city.trim())
+    onSearch(city.trim());
   }
 
   return (
@@ -17,15 +17,11 @@ function SearchBar({ onSearch, loading }) {
         value={city}
         onChange={(event) => setCity(event.target.value)}
       />
-     <button
-  onClick={handleSearch}
-  disabled={loading}
->
-  {loading ? "Searching..." : "Search"}
-</button>
-      
+      <button onClick={handleSearch} disabled={loading}>
+        {loading ? "Searching..." : "Search"}
+      </button>
     </div>
-  )
+  );
 }
 
-export default SearchBar
+export default SearchBar;
